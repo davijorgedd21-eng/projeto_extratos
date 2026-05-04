@@ -28,6 +28,8 @@ Cada módulo possui uma responsabilidade específica dentro do pipeline de dados
 
 ## Pipeline de processamento de dados
 
+O sistema deve receber os arquvios ".csv" dentro da pasta "extratos". Após isso, caso o "watchdog.py" já tenha sido inicializado, o processo será feito automaticamente. Caso não, precisa ser executado o "main.py":
+
 CSV recebido → Monitoramento automático → Padronização → Consolidação → Análise → Geração de PDF e gráficos
 
 
